@@ -1,0 +1,6 @@
+<h2>Users from API</h2>
+<ul>
+  @for (u of users; track u.id) {
+    <li>{{ u.name }} ({{ u.email }})</li>
+  }
+</ul>

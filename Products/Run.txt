@@ -1,0 +1,22 @@
+--- Question 1 (Express.js) ---
+1. Required installation:
+   sudo apt update
+   sudo apt install -y nodejs npm curl
+   cd q1
+   npm install
+
+2. Start the Express server:
+   node server.js
+
+3. Test routes using curl (in a new terminal):
+   Read all products:
+   curl http://localhost:3000/products
+
+   Create a product:
+   curl -X POST http://localhost:3000/products -H "Content-Type: application/json" -d '{"name":"Keyboard","price":1200}'
+
+4. Browser URL (for GET routes):
+   http://localhost:3000
+
+5. Verify:
+   Confirm GET /products returns the initial and newly created products.

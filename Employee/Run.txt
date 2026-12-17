@@ -1,0 +1,22 @@
+--- Question 2 (Express.js) ---
+1. Required installation:
+   sudo apt update
+   sudo apt install -y nodejs npm curl
+   cd q2
+   npm install
+
+2. Start the Express server:
+   node server.js
+
+3. Test routes using curl (in a new terminal):
+   Create a user:
+   curl -X POST http://localhost:3000/users -H "Content-Type: application/json" -d '{"name":"Rohan","email":"rohan@example.com"}'
+
+   Read users:
+   curl http://localhost:3000/users
+
+4. Browser URL (for GET routes):
+   http://localhost:3000
+
+5. Verify:
+   Confirm POST /users creates a user and GET /users lists it.

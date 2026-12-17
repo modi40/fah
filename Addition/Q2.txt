@@ -1,0 +1,1 @@
+Q.2) Create a Node.js application that reads data from multiple files asynchronously using promises and async/await

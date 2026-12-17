@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" ng-app>
+<head>
+  <meta charset="utf-8">
+  <title>Fetch Details</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="students=[
+  {id:1, name:'Amit', course:'MSc CS', city:'Pune'},
+  {id:2, name:'Neha', course:'MSc CS', city:'Mumbai'},
+  {id:3, name:'Rohan', course:'MSc CS', city:'Nashik'}
+]">
+  <h2>Student Details</h2>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Course</th>
+      <th>City</th>
+    </tr>
+    <tr ng-repeat="s in students">
+      <td>{{s.id}}</td>
+      <td>{{s.name}}</td>
+      <td>{{s.course}}</td>
+      <td>{{s.city}}</td>
+    </tr>
+  </table>
+</body>
+</html>

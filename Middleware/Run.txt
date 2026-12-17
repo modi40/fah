@@ -1,0 +1,25 @@
+--- Question 1 (Express.js) ---
+1. Required installation:
+   sudo apt update
+   sudo apt install -y nodejs npm curl
+   cd q1
+   npm install
+
+2. Start the Express server:
+   node server.js
+
+3. Test routes using curl (in a new terminal):
+   Valid JSON request:
+   curl -X POST http://localhost:3000/submit -H "Content-Type: application/json" -d '{"name":"Amit","email":"amit@example.com"}'
+
+   Valid Form Data request:
+   curl -X POST http://localhost:3000/submit -d "name=Amit&email=amit@example.com"
+
+   Invalid request:
+   curl -X POST http://localhost:3000/submit -H "Content-Type: application/json" -d '{"name":"Amit"}'
+
+4. Browser URL (for GET routes):
+   http://localhost:3000
+
+5. Verify:
+   Confirm HTTP 200 JSON response for valid input and HTTP 400 error JSON for invalid input.

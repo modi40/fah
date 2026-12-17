@@ -1,0 +1,1 @@
+Q.1) Create a simple Angular component that takes input data and displays it.

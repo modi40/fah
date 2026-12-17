@@ -1,0 +1,1 @@
+Q.1) Develop an Express.js application that defines routes for Create and Read operations on a resource (products).

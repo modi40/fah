@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" ng-app>
+<head>
+  <meta charset="utf-8">
+  <title>AngularJS Addition</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="num1=10; num2=20; showResult=false; isDisabled=false">
+  <h2>Addition of Two Numbers</h2>
+  <p>Number 1: <input type="number" ng-model="num1"></p>
+  <p>Number 2: <input type="number" ng-model="num2"></p>
+  <p>
+    <label><input type="checkbox" ng-model="isDisabled"> Disable Add Button</label>
+  </p>
+  <button ng-click="showResult=true" ng-disabled="isDisabled">Add Numbers</button>
+  <p ng-show="showResult">Sum: <span ng-bind="num1 + num2"></span></p>
+</body>
+</html>

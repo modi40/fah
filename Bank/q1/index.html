@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" ng-app>
+<head>
+  <meta charset="utf-8">
+  <title>Bank Details</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="banks=[
+  {name:'State Bank of India', micr:'411002002', ifc:'SBIN0000454', address:'FC Road, Pune'},
+  {name:'HDFC Bank', micr:'411240003', ifc:'HDFC0000104', address:'JM Road, Pune'},
+  {name:'ICICI Bank', micr:'411229004', ifc:'ICIC0000039', address:'Camp, Pune'}
+]">
+  <h2>Bank Details</h2>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>Bank Name</th>
+      <th>MICR Code</th>
+      <th>IFC Code</th>
+      <th>Address</th>
+    </tr>
+    <tr ng-repeat="b in banks">
+      <td>{{b.name}}</td>
+      <td>{{b.micr}}</td>
+      <td>{{b.ifc}}</td>
+      <td>{{b.address}}</td>
+    </tr>
+  </table>
+</body>
+</html>

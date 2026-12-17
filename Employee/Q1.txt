@@ -1,0 +1,1 @@
+Q.1) Write an AngularJS script to print details of Employee (employee name, employee Id,Pin code, address etc.) in tabular form using ng-repeat.

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" ng-app>
+<head>
+  <meta charset="utf-8">
+  <title>Employee Details</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="employees=[
+  {id:101, name:'Rahul Sharma', pincode:'411001', address:'MG Road, Pune'},
+  {id:102, name:'Priya Patil', pincode:'411004', address:'FC Road, Pune'},
+  {id:103, name:'Suresh Joshi', pincode:'411038', address:'Kothrud, Pune'}
+]">
+  <h2>Employee Details</h2>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>Employee ID</th>
+      <th>Employee Name</th>
+      <th>Pin Code</th>
+      <th>Address</th>
+    </tr>
+    <tr ng-repeat="e in employees">
+      <td>{{e.id}}</td>
+      <td>{{e.name}}</td>
+      <td>{{e.pincode}}</td>
+      <td>{{e.address}}</td>
+    </tr>
+  </table>
+</body>
+</html>

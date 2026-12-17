@@ -1,0 +1,62 @@
+Full Stack Development-II Practical Exam Solutions Index
+========================================================
+
+Folder: Addition/
+  Q.1) Write an AngularJS script for addition of two numbers using ng-init, ng-model & ng-bind. And also demonstrate ng-show, ng-disabled, ng-click directives on button component.
+  Q.2) Create a Node.js application that reads data from multiple files asynchronously using promises and async/await
+
+Folder: Bank/
+  Q.1) Write an AngularJS script to print details of bank (bank name, MICR code, IFC code, address etc.) in tabular form using ng-repeat.
+  Q.2) Create a simple Angular application that fetches data from an API using HttpClient. Implement an Observable to fetch data from an API endpoint.
+
+Folder: Games/
+  Q.1) Write an AngularJS script to display list of games stored in an array on click of button using ng-click and also demonstrate ng-init, ng-bind directive of AngularJS.
+  Q.2) Find a company with a workforce greater than 30 in the array (use find by id method)
+
+Folder: Fetch/
+  Q.1) Fetch the details using ng-repeat in AngularJS
+  Q.2) Express.js application to include middleware for parsing request bodies (e.g., JSON, form data) and validating input data.
+
+Folder: Input/
+  Q.1) Create a simple Angular component that takes input data and displays it.
+  Q.2) Implement a simple server using Node.js.
+
+Folder: Products/
+  Q.1) Develop an Express.js application that defines routes for Create and Read operations on a resource (products).
+  Q.2) Find a company with a workforce greater than 30 in the array. (Using find by id method)
+
+Folder: Files/
+  Q.1) Create a Node.js application that reads data from multiple files asynchronously using promises and async/await.
+  Q.2) Develop an Express.js application that defines routes for Create and Read operations on a resource (User).
+
+Folder: API/
+  Q.1) Create a simple Angular application that fetches data from an API using HttpClient. Implement an Observable to fetch data from an API endpoint.
+  Q.2) Develop an Express.js application that defines routes for Create, Update operations on a resource (Employee).
+
+Folder: Workforce/
+  Q.1) Find a company with a workforce greater than 30 in the array. (Using find by id method).
+  Q.2) Create Express.js application to include middleware for parsing request bodies (e.g., JSON, form data) and validating input data. Send appropriate JSON responses for success and error cases.
+
+Folder: Server/
+  Q.1) Implement a simple server using Node.js.
+  Q.2) Extend the previous Express.js application to include middleware for parsing request bodies (e.g., JSON, form data) and validating input data. Send appropriate JSON responses for success and error cases.
+
+Folder: Movie/
+  Q.1) Develop an Express.js application that defines routes for Create operations on a resource (Movie).
+  Q.2) Create Angular application that print the name of students who play basketball using filter and map method.
+
+Folder: Employee/
+  Q.1) Write an AngularJS script to print details of Employee (employee name, employee Id,Pin code, address etc.) in tabular form using ng-repeat.
+  Q.2) Develop an Express.js application that defines routes for Create operations on a resource (User).
+
+Folder: Middleware/
+  Q.1) Extend the previous Express.js application to include middleware for parsing request bodies (e.g., JSON, form data) and validating input data. Send appropriate JSON responses for success and error cases.
+  Q.2) Create a simple Angular component that takes input data and displays it.
+
+Folder: Percentage/
+  Q.1) Create Angular application that print the name of students who got 85% using filter and map method.
+  Q.2) Develop an Express.js application that defines routes for Create, Update operations on a resource (Employee).
+
+Folder: Salary/
+  Q.1) Find an emp with a Salary greater than 25000 in the array. (Using find by id method)
+  Q.2) Create Angular application that print the name of students who got 85% using filter and map method.

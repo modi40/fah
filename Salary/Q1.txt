@@ -1,0 +1,1 @@
+Q.1) Find an emp with a Salary greater than 25000 in the array. (Using find by id method)

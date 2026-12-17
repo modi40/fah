@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en" ng-app>
+<head>
+  <meta charset="utf-8">
+  <title>Games List</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="title='List of Games'; games=['Cricket','Football','Basketball','Chess','Badminton']; showGames=false">
+  <h2 ng-bind="title"></h2>
+  <button ng-click="showGames=true">Show Games</button>
+  <ul ng-show="showGames">
+    <li ng-repeat="g in games" ng-bind="g"></li>
+  </ul>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Q.1) Find a company with a workforce greater than 30 in the array. (Using find by id method).

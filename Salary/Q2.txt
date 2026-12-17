@@ -1,0 +1,1 @@
+Q.2) Create Angular application that print the name of students who got 85% using filter and map method.
